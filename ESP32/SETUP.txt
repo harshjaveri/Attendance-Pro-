@@ -1,0 +1,1 @@
+Before compiling: copy secrets.example.h to secrets.h and fill in your own credentials. The real secrets.h is ignored by Git and should never be uploaded.

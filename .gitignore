@@ -1,0 +1,22 @@
+# Local credentials and secrets
+ESP32/secrets.h
+.env
+.env.*
+.dev.vars
+
+# Arduino IDE
+*.ino.elf
+*.ino.hex
+*.elf
+*.hex
+build/
+.cache/
+
+# Cloudflare / Node tooling
+.wrangler/
+node_modules/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
